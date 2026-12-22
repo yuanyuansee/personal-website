@@ -17,32 +17,25 @@
 <hr />
 
 <section id="education">
-    <h2>Education</h2>
-
+    <h2>education</h2>
+@foreach (var entry in Model.Education)
+{
+    <div class="job">
+        <p class="dates">@entry.Dates</p>
+        <div>
+            <h3>@entry.Title</h3>
+            <p class="meta">@entry.Where</p>
+            <p>@entry.Content</p>
+        </div>
+    </div>
+}
     
-    <div class="job">
-        <p class="dates">2026 — 2029</p>
-        <div>
-            <h3>B.S. in Computer Science &amp; Mathematics</h3>
-            <p class="meta">The University of Texas at Austin · Turing Scholar</p>
-            <p>Relevant coursework: Data Structures and Algorithms, Computer Architecture, Discrete Math, Linear Algebra, Probability.</p>
-        </div>
-    </div>
-
-    <div class="job">
-        <p class="dates">2022 — 2026</p>
-        <div>
-            <h3>High School</h3>
-            <p class="meta">Westwood High School</p>
-            <p>Relevant coursework: AP Calculus BC, AP Statistics, AP Computer Science A, AP Physics C, AP Chemistry.</p>
-        </div>
-    </div>
 </section>
 
 <hr />
 
 <section id="experience">
-    <h2>Experience</h2>
+    <h2>experience</h2>
     @foreach (var entry in Model.Experience)
 {
     <div class="job">
@@ -70,8 +63,7 @@
         </div>
     </div>
     <p class="meta">
-    Publication: <a href="https://ieeexplore.ieee.org/document/11721105">Exploring Vehicle-to-Grid Applications for Electric School Buses</a>, IEEE Transactions on Industry Applications
-, 2026
+    Publication: <a href="https://ieeexplore.ieee.org/document/11721105">Exploring Vehicle-to-Grid Applications for Electric School Buses</a>, IEEE Transactions on Industry Applications, 2026
 </p>
 </section>
 
@@ -86,29 +78,16 @@
 
 <section id="awards">
     <h2>awards</h2>
-     <div class="job">
-        <p class="dates">2025</p>
+    @foreach (var entry in Model.Awards)
+{
+    <div class="job">
+        <p class="dates">@entry.Dates</p>
         <div>
-            <p> USAMO Qualifier</p>
+            <p>@entry.Title</p>
         </div>
-        <p class="dates">2020-2025</p>
-        <div>
-            <p> 6x AIME Qualifier, 2x MPFG Qualifier</p>
-        </div>
-         <p class="dates">2025</p>
-        <div>
-            <p> Stanford Math Tournament Top 5</p>
-        </div>
-         <p class="dates">2023-2025</p>
-        <div>
-            <p> 3x TMEA All State Cellist</p>
-        </div>
-         <p class="dates">2024, 2025</p>
-        <div>
-            <p> 2x PVSA Gold Winner</p>
-        </div>
-        
     </div>
+}
+     
 
 </section>
 
@@ -119,7 +98,21 @@
     <ul>
         <li> I've played soccer for practially my entire life; <a href= "https://www.youtube.com/watch?v=uVc9R5Gla-s&list=PLDyHI-zmoZPM"> 
         here</a> are a couple of cool freestyling tricks from my prime!</li>
-        <li> I play cello in chamber music and orchestral settings! Some of my favorite pieces include Bartok's Concerto for Orchestra, Khachaturian's Adagio and Spartacus, and most works by Shostakovich. </li>
-        <li> I like eating food! Find me on beli <a href = "https://beliapp.co/profile/yuanyuanc">here</a>.</li>
+        <li> I play cello in chamber music and orchestral settings! Some of my favorite pieces include Bartok's Concerto for Orchestra, Khachaturian's Adagio and Spartacus, and most works by Shostakovich. Listen to some of my performances <a href = "https://www.youtube.com/watch?v=CTafSbRErZA"> here</a> and 
+        <a href = "https://youtu.be/IJbzZIF51jQ?si=nmeYGsxaQaiCAG8m"> here</a>.</li>
+        <li> I like eating food - connect with me on <a href = "https://beliapp.co/profile/yuanyuanc">beli</a>!</li>
     </ul>
+</section>
+
+<hr />
+
+<section id="contact">
+    <h2>contact me!</h2>
+    <p>I'm always happy to chat about math, software, research, or music. The best way to reach me is email.</p>
+
+    <div class="buttons">
+        <a href="mailto: adrianacheng@utexas.edu" class="btn-link primary">Email me</a>
+        <a href="https://www.linkedin.com/in/adriana-cheng-359107320/" class="btn-link">LinkedIn</a>
+        <a href="https://github.com/yuanyuansee" class="btn-link">GitHub</a>
+    </div>
 </section>

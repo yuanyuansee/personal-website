@@ -12,9 +12,20 @@
     <link href="https://fonts.googleapis.com/css2?family=Piazzolla:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="~/PersonalSite.styles.css" asp-append-version="true" />
 </head>
+
 <body>
-    <header>
-    </header>
+    <header class="site-nav">
+    <nav aria-label="Sections">
+        <a href="#about">about</a>
+        <a href="#education">education</a>
+        <a href="#experience">experience</a>
+        <a href="#research">research</a>
+        <a href="#projects">projects</a>
+        <a href="#awards">awards</a>
+        <a href="#fun-facts">fun facts</a>
+        <a href="#contact">contact</a>
+    </nav>
+</header>
     <div class="container">
         <main role="main" class="pb-3">
             @RenderBody()

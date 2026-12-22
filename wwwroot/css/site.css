@@ -1,3 +1,24 @@
+/* Variables */
+
+:root {
+    --bg: #1A1716;  --text: #EDE6E1;  --muted: #A39A94;  --rule: #3A3330;
+    --accent: #E5574B;  --accent-hover: #F08A80;
+}
+
+
+/* Page basics */
+
+/* Scroll smoothly instead of jumping */
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
 body {
     background: #22252A;
     color: #E6E6E3;
@@ -13,13 +34,12 @@ body {
     padding-bottom: 96px;
 }
 
-h1, h2 {
-    font-weight: 600;
-    line-height: 1.2;
+/* Leave room so the sticky bar doesn't cover section headings */
+section {
+    scroll-margin-top: 80px;
 }
-h1 { font-size: 44px; }
-h2 { font-size: 32px; margin-bottom: 12px; }
 
+/* Divider between sections */
 hr {
     border: 0;
     border-top: 2px solid #4A4E56;
@@ -27,32 +47,76 @@ hr {
     margin: 40px 0;
 }
 
-a { color: #8CC4FF; }
-a:hover { color: #B8DCFF; }
 
-li + li { margin-top: 8px; }
+/* Text and links */
 
-/* Section labels: small, all caps, spaced out, dim */
+/* Your name: a thin red underline */
+h1 {
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 3px;
+    text-underline-offset: 10px;
+}
+
+/* Section names (education, experience...) */
 h2 {
-    font-size: 15px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: #A8ABB0;
-    margin-bottom: 24px;
+    color: var(--accent);
+    font-size: 24px;
 }
 
-/* Each job: two columns, dates on the left */
-.job {
-    display: grid;
-    grid-template-columns: 140px 1fr;
-    column-gap: 32px;
+/* Entry titles */
+h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 4px;
 }
-.job + .job { margin-top: 32px; }
 
-.dates { font-size: 16px; color: #A8ABB0; }
-h3 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
-.meta { color: #A8ABB0; margin-bottom: 8px; }
+a {
+    color: var(--accent);
+}
+
+a:hover {
+    color: #FF9B9B;
+}
+
+li + li {
+    margin-top: 8px;
+}
+
+
+/* Nav bar */
+
+/* Stays at the top while you scroll */
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    max-width: 800px;          /* match .container max-width */
+    margin: 0 auto;
+    padding: 0 12px;           /* match .container side padding */
+    background: #22252A;
+}
+
+.site-nav nav {
+    padding: 14px 0;
+    border-bottom: 1px solid #3A3E45;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    font-size: 16px;
+}
+
+.site-nav a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    color: #FF9B9B;
+}
+
+
+/* Intro (name + photo) */
 
 .intro {
     display: grid;
@@ -62,13 +126,70 @@ h3 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
     align-items: center;
 }
 
-/* On phones, stack them again */
-@media (max-width: 600px) {
-    .intro { grid-template-columns: 1fr; }
-}
-
 .photo {
     width: 220px;
     max-width: 100%;
     border-radius: 12px;
+}
+
+/* On phones, stack the text and photo */
+@media (max-width: 600px) {
+    .intro {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Entries (education, experience, research, awards) */
+
+/* Two columns, dates on the left */
+.job {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    column-gap: 32px;
+}
+
+.job + .job {
+    margin-top: 32px;
+}
+
+.dates {
+    font-size: 16px;
+    color: #A8ABB0;
+}
+
+.meta {
+    color: #A8ABB0;
+    margin-bottom: 8px;
+}
+
+/* Awards are one line each, so space them closer together */
+#awards p {
+    margin-bottom: 0;
+}
+
+#awards .job + .job {
+    margin-top: 10px;
+}
+
+/* Row of buttons */
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* Each button: outlined pill */
+.btn-link {
+    padding: 8px 18px;
+    border: 2px solid var(--accent);
+    border-radius: 999px;
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 17px;
+}
+.btn-link:hover {
+    background: var(--accent);
+    color: var(--bg);
 }

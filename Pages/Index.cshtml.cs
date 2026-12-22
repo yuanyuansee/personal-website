@@ -16,9 +16,15 @@ public class IndexModel : PageModel
     }
     public List<Entry> Experience { get; set; } = new List<Entry>();
 
+    public List<Entry> Awards { get; set; } = new List<Entry>();
+
+    public List<Entry> Education { get; set; } = new List<Entry>();
+
     public void OnGet()
     {
         Experience = _entries.Load("experience");
+        Awards = _entries.Load("awards");
+        Education = _entries.Load("education");
     }
 
 }
