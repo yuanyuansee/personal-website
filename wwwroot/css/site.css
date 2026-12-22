@@ -1,31 +1,74 @@
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
-}
-
 body {
-  margin-bottom: 60px;
+    background: #22252A;
+    color: #E6E6E3;
+    font-family: 'Piazzolla', Georgia, serif;
+    font-size: 20px;
+    font-weight: 350;
+    line-height: 1.75;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+.container {
+    max-width: 800px;
+    padding-top: 64px;
+    padding-bottom: 96px;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+h1, h2 {
+    font-weight: 600;
+    line-height: 1.2;
+}
+h1 { font-size: 44px; }
+h2 { font-size: 32px; margin-bottom: 12px; }
+
+hr {
+    border: 0;
+    border-top: 2px solid #4A4E56;
+    opacity: 1;
+    margin: 40px 0;
+}
+
+a { color: #8CC4FF; }
+a:hover { color: #B8DCFF; }
+
+li + li { margin-top: 8px; }
+
+/* Section labels: small, all caps, spaced out, dim */
+h2 {
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #A8ABB0;
+    margin-bottom: 24px;
+}
+
+/* Each job: two columns, dates on the left */
+.job {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    column-gap: 32px;
+}
+.job + .job { margin-top: 32px; }
+
+.dates { font-size: 16px; color: #A8ABB0; }
+h3 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+.meta { color: #A8ABB0; margin-bottom: 8px; }
+
+.intro {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: start;
+    column-gap: 64px;
+    align-items: center;
+}
+
+/* On phones, stack them again */
+@media (max-width: 600px) {
+    .intro { grid-template-columns: 1fr; }
+}
+
+.photo {
+    width: 220px;
+    max-width: 100%;
+    border-radius: 12px;
 }

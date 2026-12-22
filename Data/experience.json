@@ -1,0 +1,6 @@
+[
+    { "Title": "Undergraduate Course Assistant", "Where": "University of Texas at Austin", "Dates": "Jan 2027 — Present", "Content": "CS 311 Discrete Math TA" },
+    { "Title": "Mathematics Tutor", "Where": "Wyzant, Self-Employment", "Dates": "Aug 2026 — Present", "Content": "Tutor high school and college students one-on-one in AMC 10/12 competition math, SAT math, and calculus." },
+    { "Title": "Software Engineer Intern", "Where": "Junction Technology Group", "Dates": "Jun — Aug 2026", "Content": "Built and shipped a full-stack production web app (Blazor Server, ASP.NET Core Web API, Azure SQL) to view and export production feedback data, with cookie-based authentication and PBKDF2 password hashing for secure access." },
+    { "Title": "WiSE", "Where": "Jane Street", "Dates": "Jul 2026", "Content": "Selected for an invitation-only program at Jane Street focused on quantitative finance and trading." }  
+]

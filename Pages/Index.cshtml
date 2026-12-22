@@ -4,7 +4,122 @@
     ViewData["Title"] = "Home page";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+
+<section id="about" class="intro">
+    <div>
+        <p>Hello! I'm</p>
+        <h1>Adriana Cheng</h1>
+        <p>CS (Turing) + Math at UT Austin</p>
+    </div>
+    <img src="~/images/hello.jpeg" alt="Adriana smiling at the camera" class="photo" />
+</section>
+
+<hr />
+
+<section id="education">
+    <h2>Education</h2>
+
+    
+    <div class="job">
+        <p class="dates">2026 — 2029</p>
+        <div>
+            <h3>B.S. in Computer Science &amp; Mathematics</h3>
+            <p class="meta">The University of Texas at Austin · Turing Scholar</p>
+            <p>Relevant coursework: Data Structures and Algorithms, Computer Architecture, Discrete Math, Linear Algebra, Probability.</p>
+        </div>
+    </div>
+
+    <div class="job">
+        <p class="dates">2022 — 2026</p>
+        <div>
+            <h3>High School</h3>
+            <p class="meta">Westwood High School</p>
+            <p>Relevant coursework: AP Calculus BC, AP Statistics, AP Computer Science A, AP Physics C, AP Chemistry.</p>
+        </div>
+    </div>
+</section>
+
+<hr />
+
+<section id="experience">
+    <h2>Experience</h2>
+    @foreach (var entry in Model.Experience)
+{
+    <div class="job">
+        <p class="dates">@entry.Dates</p>
+        <div>
+            <h3>@entry.Title</h3>
+            <p class="meta">@entry.Where</p>
+            <p>@entry.Content</p>
+        </div>
+    </div>
+}
+
+   
+</section>
+
+<hr />
+<section id="research">
+    <h2>research</h2>
+     <div class="job">
+        <p class="dates">2024 — 2026</p>
+        <div>
+            <h3>Researcher</h3>
+            <p class="meta">The University of Texas at Arlington</p>
+            <p>Built a linear program that schedules electric school bus charging and discharging against ERCOT prices, subject to battery, charger, and route constraints, showing that a single Round Rock ISD bus could earn $8,138/year and reach 10% lower lifetime cost than a diesel bus.</p>
+        </div>
+    </div>
+    <p class="meta">
+    Publication: <a href="https://ieeexplore.ieee.org/document/11721105">Exploring Vehicle-to-Grid Applications for Electric School Buses</a>, IEEE Transactions on Industry Applications
+, 2026
+</p>
+</section>
+
+<hr />
+
+<section id="projects">
+    <h2>projects</h2>
+    <p> coming soon! </p>
+</section>
+
+<hr />
+
+<section id="awards">
+    <h2>awards</h2>
+     <div class="job">
+        <p class="dates">2025</p>
+        <div>
+            <p> USAMO Qualifier</p>
+        </div>
+        <p class="dates">2020-2025</p>
+        <div>
+            <p> 6x AIME Qualifier, 2x MPFG Qualifier</p>
+        </div>
+         <p class="dates">2025</p>
+        <div>
+            <p> Stanford Math Tournament Top 5</p>
+        </div>
+         <p class="dates">2023-2025</p>
+        <div>
+            <p> 3x TMEA All State Cellist</p>
+        </div>
+         <p class="dates">2024, 2025</p>
+        <div>
+            <p> 2x PVSA Gold Winner</p>
+        </div>
+        
+    </div>
+
+</section>
+
+<hr />
+
+<section id="fun-facts">
+    <h2>more interesting facts about me</h2>
+    <ul>
+        <li> I've played soccer for practially my entire life; <a href= "https://www.youtube.com/watch?v=uVc9R5Gla-s&list=PLDyHI-zmoZPM"> 
+        here</a> are a couple of cool freestyling tricks from my prime!</li>
+        <li> I play cello in chamber music and orchestral settings! Some of my favorite pieces include Bartok's Concerto for Orchestra, Khachaturian's Adagio and Spartacus, and most works by Shostakovich. </li>
+        <li> I like eating food! Find me on beli <a href = "https://beliapp.co/profile/yuanyuanc">here</a>.</li>
+    </ul>
+</section>
