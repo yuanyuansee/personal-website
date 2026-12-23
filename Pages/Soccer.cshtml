@@ -1,0 +1,30 @@
+@page
+@model SoccerModel
+@{
+    ViewData["Title"] = "Soccer";
+}
+
+@section Head {
+    <meta name="robots" content="noindex">
+}
+
+
+<h1>Soccer clips!</h1>
+
+<div class="carousel" tabindex="0" aria-label="Soccer clips, scroll sideways">
+    @foreach (var entry in Model.Clips)
+    {
+        <figure class="clip">
+            @if (entry.YouTubeId != null)
+            {
+                <iframe src="https://www.youtube-nocookie.com/embed/@entry.YouTubeId"
+                        title="@entry.Title" allowfullscreen loading="lazy"></iframe>
+            }
+            else
+            {
+                <video src="~/videos/@entry.File" controls preload="metadata" playsinline></video>
+            }
+            <figcaption>@entry.Title</figcaption>
+        </figure>
+    }
+</div>
