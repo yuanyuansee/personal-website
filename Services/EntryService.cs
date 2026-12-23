@@ -12,7 +12,7 @@ public class EntryService
         _dataFolder = Path.Combine(env.ContentRootPath, "Data");
     }
 
-    public List<Entry> Load(string section)
+    public List<T> Load<T>(string section)
     {
         var filePath = Path.Combine(_dataFolder, $"{section}.json");
         if (!File.Exists(filePath))
@@ -21,7 +21,7 @@ public class EntryService
         }
 
         var jsonData = File.ReadAllText(filePath);
-        return JsonSerializer.Deserialize<List<Entry>>(jsonData) ?? new List<Entry>();
+        return JsonSerializer.Deserialize<List<T>>(jsonData) ?? new List<T>();
     }
 
 

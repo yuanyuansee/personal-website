@@ -22,9 +22,9 @@ public class IndexModel : PageModel
 
     public void OnGet()
     {
-        Experience = _entries.Load("experience");
-        Awards = _entries.Load("awards");
-        Education = _entries.Load("education");
+        Experience = _entries.Load<Entry>("experience");
+        Awards = _entries.Load<Entry>("awards");
+        Education = _entries.Load<Entry>("education");
     }
 
 }

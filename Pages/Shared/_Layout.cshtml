@@ -11,19 +11,20 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Piazzolla:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="~/PersonalSite.styles.css" asp-append-version="true" />
+    @await RenderSectionAsync("Head", required: false)
 </head>
 
 <body>
     <header class="site-nav">
     <nav aria-label="Sections">
-        <a href="#about">about</a>
-        <a href="#education">education</a>
-        <a href="#experience">experience</a>
-        <a href="#research">research</a>
-        <a href="#projects">projects</a>
-        <a href="#awards">awards</a>
-        <a href="#fun-facts">fun facts</a>
-        <a href="#contact">contact</a>
+        <a asp-page="/Index" asp-fragment="about">about</a>
+        <a asp-page="/Index" asp-fragment="education">education</a>
+        <a asp-page="/Index" asp-fragment="experience">experience</a>
+        <a asp-page="/Index" asp-fragment="research">research</a>
+        <a asp-page="/Index" asp-fragment="projects">projects</a>
+        <a asp-page="/Index" asp-fragment="awards">awards</a>
+        <a asp-page="/Index" asp-fragment="fun-facts">fun facts</a>
+        <a asp-page="/Index" asp-fragment="contact">contact</a>
     </nav>
 </header>
     <div class="container">
