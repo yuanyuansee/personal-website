@@ -203,6 +203,24 @@ li + li {
     padding-bottom: 12px;
     margin-top: 32px;
 }
+/* Always-visible white scrollbar, as wide as the video */
+.carousel::-webkit-scrollbar {
+    height: 14px;
+}
+.carousel::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 7px;
+}
+.carousel::-webkit-scrollbar-thumb {
+    background: #fff;
+    border-radius: 7px;
+}
+/* Firefox doesn't support the rules above */
+@supports not selector(::-webkit-scrollbar) {
+    .carousel {
+        scrollbar-color: #fff rgba(255, 255, 255, 0.2);
+    }
+}
 .clip {
     flex: 0 0 100%;
     scroll-snap-align: start;
