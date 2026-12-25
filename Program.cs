@@ -18,6 +18,10 @@ if (!app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
+// Serves the videos. In development, MapStaticAssets can answer range requests with
+// the whole file, which breaks video playback. Must come before UseRouting.
+app.UseStaticFiles();
+
 app.UseRouting();
 
 app.UseAuthorization();

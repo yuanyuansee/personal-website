@@ -1,10 +1,42 @@
 [
     {
+        "Title": "First Slide Tackle",
+        "File": "firstslidetackle.mp4"
+    },
+    {
+        "Title": "Goal",
+        "File": "goal.mp4"
+    },
+    {
+        "Title": "Hop Around the World",
+        "File": "hoparoundtheworld.mp4"
+    },
+    {
         "Title": "Around the World",
         "YouTubeId": "qk2ZIOTuILI"
     },
     {
+        "Title": "Left Foot Around the World",
+        "File": "leftfoot.mp4"
+    },
+    {
         "Title": "Rainbow",
-        "YouTubeId": "uVc9R5Gla-s"
+        "File": "rainbow.mp4"
+    },
+    {
+        "Title": "Fun Times",
+        "File": "slide.mp4"
+    },
+    {
+        "Title": "Fun Times Part 2",
+        "File": "slidetackle.mp4"
+    },
+    {
+        "Title": "???",
+        "File": "double.mp4"
+    },
+    {
+        "Title": "Rolling Down A Hill",
+        "File": "hill.mp4"
     }
 ]
